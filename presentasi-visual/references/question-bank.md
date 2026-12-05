@@ -1,6 +1,6 @@
 # Bank Pertanyaan
 
-Pakai `AskUserQuestion` (maksimal 4 pertanyaan per panggilan, 2–4 opsi per pertanyaan, user selalu bisa memilih "Other"). Opsi yang direkomendasikan ditaruh pertama dengan label "(Disarankan)". Lewati pertanyaan yang jawabannya sudah jelas dari bahan.
+Pakai alat pertanyaan pilihan ganda bila tersedia (misal `AskUserQuestion` di Claude Code: maksimal 4 pertanyaan per panggilan, 2–4 opsi). Tanpa alat itu, kirim satu pesan berisi pertanyaan bernomor dengan opsi a/b/c dan "lainnya". Opsi yang direkomendasikan ditaruh pertama dengan label "(Disarankan)". Lewati pertanyaan yang jawabannya sudah jelas dari bahan.
 
 ## A. Konteks (Fase 1)
 
